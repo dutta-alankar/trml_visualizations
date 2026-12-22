@@ -1,0 +1,25 @@
+2026-12-18 18:29:04 submitted 
+stills   1155820  array 0-3
+slices   1155821  array 0-3
+compare  1155822  array 0-2
+movies3d 1155823  array 0-11 (held until the local da_k0_N40 job is done)
+index    1155824  afterany all
+2026-12-18 19:03:00 1155823_0 cancelled: da_k0_N40 was finished locally (16 movies, 19:01); 3D array released 19:01:49
+
+2026-12-21 12:35:00 submitted (21 Dec restyle: title card, 0.5x speed, time at top centre, passive scalar, zoom variants; STALE_BEFORE 2026-12-21T12:34:48+01:00)
+movies3d 1156579  array 0-31 (make_movies3d.py --list-tasks: 0-23 full, 24-31 single runs' zoom)
+slices   1156580  array 0-3 (full + zoom)
+compare  1156581  array 0-2 (scalar stills + gallery movies full + zoom)
+stills   1156582  array 0-3 (only the stills naming the passive scalar)
+index    1156583  afterany all
+2026-12-21 12:43:06 jobs 1156579-582 held 12:37 while the banner was made to span the whole frame and pairs/sets got one colour range per quantity (emissivity: common_erange); released with STALE_BEFORE 2026-12-21T12:42:58+01:00; nothing had started
+2026-12-21 12:49:46  held 1156579-1156582 at 12:45:23 (none started) to drop the explanatory text lines from the slice movies
+                     (Slide4 phase arrows, SlideZoom phase sentence + slice note, Gallery slice note); STALE_BEFORE -> 2026-12-21T12:49:37+01:00;
+                     released at the time above
+2026-12-21 14:23:00  1156579-1156582 were held from 13:2x (1156579_0/_1 and 1156580_0 had started with the earlier code: requeued and held)
+                     while the fifth field v_x/c_s,hot, the velocity streamlines (slice lines; tubes in every 3D rendering,
+                     one arrowhead at each line's middle, 0.75 of the first size), the colour bars' inward ticks on the
+                     label side and the 5x1 vol_fields still went in; STALE_BEFORE -> 2026-12-21T14:22:00+01:00 for every
+                     kind, STALE_STILLS = ("",) (every still is remade); time limits raised on the held jobs:
+                     slices 1156580 6 h -> 9 h, compare 1156581 8 h -> 12 h (the scripts changed to match); 3D stays 10 h
+                     (N=256 single, one theme: 6086 renders, ~3.5-4 h measured); released at the time above

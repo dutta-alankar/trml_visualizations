@@ -1,0 +1,82 @@
+host freya085  job 1155835  array task 2  Fri Dec 18 07:04:11 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_slice_movies.py --shard 2/4 --workers 10 --threads 2
+83 runs selected, 69 to do
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[1/69] k0.005411_Da0.1465_N40_M0.665: 452 frames (214 s)  elapsed 3.7 min
+[2/69] k0.005411_Da1.465e+05_N40_M0.665: 452 frames (217 s)  elapsed 3.7 min
+[3/69] k0.005411_Da14.65_N40_M0.665: 452 frames (229 s)  elapsed 3.9 min
+[4/69] k0.005411_Da586_N40_M0.665: 452 frames (252 s)  elapsed 4.3 min
+[5/69] k0.005411_Da73.25_N40_M0.665: 452 frames (256 s)  elapsed 4.4 min
+[6/69] k0.005411_Da2.93e+05_N40_M0.665: 452 frames (277 s)  elapsed 4.7 min
+[7/69] k0.005411_Da293_N40_M0.665: 452 frames (280 s)  elapsed 4.8 min
+[8/69] k2.164_Da14.65_N80_M0.665: 452 frames (442 s)  elapsed 7.5 min
+[9/69] k0.05411_Da1.465e+04_N40_M0.665: 452 frames (230 s)  elapsed 7.6 min
+[10/69] k0_Da14.65_N80_M0.665: 452 frames (458 s)  elapsed 7.7 min
+[11/69] k0.005411_Da8789_N40_M0.665: 452 frames (248 s)  elapsed 7.8 min
+[12/69] k0.05411_Da7.324e+05_N40_M0.665: 452 frames (215 s)  elapsed 8.3 min
+[13/69] k0.05411_Da1318_N40_M0.665: 452 frames (269 s)  elapsed 8.4 min
+[14/69] k0.05411_Da2.93e+04_N40_M0.665: 452 frames (251 s)  elapsed 8.5 min
+[15/69] k0.05411_Da2930_N40_M0.665: 452 frames (260 s)  elapsed 8.7 min
+[16/69] k0.05411_Da5860_N40_M0.665: 452 frames (257 s)  elapsed 9.0 min
+[17/69] k0.05411_Da878.9_N40_M0.665: 452 frames (250 s)  elapsed 11.7 min
+[18/69] k0.3_Da1.465_N40_M0.665: 452 frames (275 s)  elapsed 12.1 min
+[19/69] k0.3_Da146.5_N40_M0.665: 452 frames (268 s)  elapsed 12.3 min
+[20/69] k0.3_Da1025_N40_M0.665: 452 frames (275 s)  elapsed 12.3 min
+[21/69] k0.3_Da205.1_N40_M0.665: 452 frames (248 s)  elapsed 12.5 min
+[22/69] k0.3_Da439.5_N40_M0.665: 452 frames (248 s)  elapsed 12.5 min
+[23/69] k0.3_Da586_N40_M0.665: 452 frames (263 s)  elapsed 12.9 min
+[24/69] k0.3_Da73.25_N40_M0.665: 452 frames (255 s)  elapsed 13.0 min
+[25/69] k0_Da14.65_N160_M0.665: 452 frames (783 s)  elapsed 13.2 min
+[26/69] k0.3_Da8789_N40_M0.665: 452 frames (275 s)  elapsed 13.6 min
+[27/69] k0.7575_Da1.465e+04_N40_M0.248: 452 frames (270 s)  elapsed 16.1 min
+[28/69] k0.7575_Da1465_N40_M0.665: 452 frames (235 s)  elapsed 16.2 min
+[29/69] k0.7575_Da2051_N40_M0.665: 452 frames (252 s)  elapsed 16.5 min
+[30/69] k0.7575_Da1172_N40_M0.665: 452 frames (263 s)  elapsed 16.5 min
+[31/69] k0.7575_Da4395_N40_M0.248: 452 frames (248 s)  elapsed 16.6 min
+[32/69] k0.7575_Da7.324_N40_M0.665: 452 frames (274 s)  elapsed 17.1 min
+[33/69] k0.7575_Da732.5_N40_M0.665: 452 frames (269 s)  elapsed 17.4 min
+[34/69] k0_Da1.465e+04_N40_M0.128: 452 frames (265 s)  elapsed 17.4 min
+[35/69] k0_Da1.465e+04_N40_M0.924: 452 frames (254 s)  elapsed 17.4 min
+[36/69] k0_Da1465_N40_M0.128: 452 frames (254 s)  elapsed 17.8 min
+[37/69] k0_Da1465_N40_M0.924: 452 frames (257 s)  elapsed 20.4 min
+[38/69] k0_Da4395_N40_M0.0665: 452 frames (263 s)  elapsed 20.6 min
+[39/69] k10.82_Da0.1465_N40_M0.665: 452 frames (257 s)  elapsed 20.8 min
+[40/69] k0_Da7.324e+05_N40_M0.479: 452 frames (260 s)  elapsed 20.9 min
+[41/69] k10.82_Da1.465e+05_N40_M0.665: 452 frames (266 s)  elapsed 21.1 min
+[42/69] k10.82_Da586_N40_M0.665: 452 frames (240 s)  elapsed 21.4 min
+[43/69] k10.82_Da14.65_N40_M0.665: 452 frames (268 s)  elapsed 21.6 min
+[44/69] k10.82_Da2.93e+05_N40_M0.665: 452 frames (259 s)  elapsed 21.7 min
+[45/69] k10.82_Da293_N40_M0.665: 452 frames (272 s)  elapsed 21.9 min
+[46/69] k10.82_Da73.25_N40_M0.665: 452 frames (255 s)  elapsed 22.1 min
+[47/69] k2.164_Da1.465e+04_N40_M0.248: 452 frames (260 s)  elapsed 24.9 min
+[48/69] k10.82_Da8789_N40_M0.665: 452 frames (268 s)  elapsed 24.9 min
+[49/69] k2.164_Da1465_N40_M0.665: 452 frames (260 s)  elapsed 25.2 min
+[50/69] k2.164_Da1172_N40_M0.665: 452 frames (265 s)  elapsed 25.2 min
+[51/69] k2.164_Da4395_N40_M0.665: 452 frames (239 s)  elapsed 25.4 min
+[52/69] k2.164_Da2051_N40_M0.665: 452 frames (268 s)  elapsed 25.5 min
+[53/69] k2.164_Da7.324e+04_N40_M0.665: 452 frames (253 s)  elapsed 25.8 min
+[54/69] k2.164_Da7324_N40_M0.665: 452 frames (268 s)  elapsed 26.1 min
+[55/69] k32.46_Da0.7325_N40_M0.665: 452 frames (274 s)  elapsed 26.5 min
+[56/69] k32.46_Da1025_N40_M0.665: 452 frames (265 s)  elapsed 26.5 min
+[57/69] k32.46_Da205.1_N40_M0.665: 452 frames (244 s)  elapsed 29.0 min
+[58/69] k32.46_Da146.5_N40_M0.665: 452 frames (250 s)  elapsed 29.1 min
+[59/69] k32.46_Da7.324_N40_M0.665: 452 frames (241 s)  elapsed 29.2 min
+[60/69] k5.411_Da0.1465_N40_M0.665: 452 frames (243 s)  elapsed 29.6 min
+[61/69] k32.46_Da732.5_N40_M0.665: 452 frames (254 s)  elapsed 29.6 min
+[62/69] k32.46_Da439.5_N40_M0.665: 452 frames (265 s)  elapsed 29.6 min
+[63/69] k5.411_Da1.465e+04_N40_M0.665: 452 frames (241 s)  elapsed 29.8 min
+[64/69] k5.411_Da1318_N40_M0.665: 452 frames (246 s)  elapsed 30.2 min
+[65/69] k5.411_Da2.93e+04_N40_M0.665: 452 frames (237 s)  elapsed 30.4 min
+[66/69] k5.411_Da2930_N40_M0.665: 452 frames (238 s)  elapsed 30.4 min
+[67/69] k5.411_Da5860_N40_M0.665: 452 frames (204 s)  elapsed 32.4 min
+[68/69] k5.411_Da7.324e+05_N40_M0.665: 452 frames (235 s)  elapsed 33.0 min
+[69/69] k5.411_Da878.9_N40_M0.665: 452 frames (232 s)  elapsed 33.1 min

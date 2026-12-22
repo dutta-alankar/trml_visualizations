@@ -1,0 +1,13 @@
+26 sets
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[1/26] da_k0: stills: skip; movies: 8 movies, 452 frames (21.3 min)  elapsed 21.3 min
+/freya/u/adutt/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-uau6feb6', '/mp-_jpxoppp', '/mp-asdtkn61', '/mp-spl0ycop', '/mp-qo2gbbkd', '/mp-p5cha56a'}
+  warnings.warn(
+26 sets
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[1/26] da_k0: stills: skip; movies: 2 movies, 452 frames (13.5 min)  elapsed 13.5 min
+[2/26] da_k0.0005411: stills: done; movies: 8 movies, 452 frames (20.1 min)  elapsed 20.2 min
+/freya/u/adutt/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-c440fxn8', '/mp-smqlwxay', '/mp-kpwy_un0', '/mp-1220wh6_', '/mp-fo5lhdp4', '/mp-z_ukved4'}
+  warnings.warn(

@@ -1,0 +1,23 @@
+[2026-12-21 15:03:35] shear_k0_Da1465_N40: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 15:04:39]   dump   0/200  renders 20  1.0 min
+[2026-12-21 15:10:35]   dump  20/200  renders 420  7.0 min
+[2026-12-21 15:26:26]   dump  40/200  renders 1220  22.8 min
+[2026-12-21 15:33:36]   dump  60/200  renders 1620  30.0 min
+[2026-12-21 15:41:20]   dump  80/200  renders 2020  37.7 min
+[2026-12-21 15:59:23]   dump 100/200  renders 2820  55.8 min
+[2026-12-21 16:07:31]   dump 120/200  renders 3220  63.9 min
+[2026-12-21 16:15:39]   dump 140/200  renders 3620  72.0 min
+[2026-12-21 16:23:29]   dump 160/200  renders 4020  79.9 min
+[2026-12-21 16:30:54]   dump 180/200  renders 4420  87.3 min
+[2026-12-21 16:48:48]   dump 200/200  renders 5205  105.2 min
+[2026-12-21 16:48:50]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_T_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:48:51]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_P_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:48:52]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_tracer_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:48:54]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_vx_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:48:56]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_edot_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:48:57]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_T_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:48:58]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_P_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:48:59]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_tracer_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:49:00]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_vx_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:49:01]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_edot_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:49:01] shear_k0_Da1465_N40: done in 105.4 min

@@ -1,0 +1,38 @@
+[2026-12-18 17:22:31] da_k0_N40: 16 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-18 17:23:26]   dump   0/200  renders 16  0.9 min
+[2026-12-18 17:28:03]   dump  20/200  renders 336  5.5 min
+/freya/u/adutt/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-z4xabdcc'}
+  warnings.warn(
+[2026-12-18 17:29:55] da_k0_N40: 16 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-18 17:30:56]   dump   0/200  renders 16  1.0 min
+[2026-12-18 17:35:31]   dump  20/200  renders 336  5.6 min
+[2026-12-18 17:48:55]   dump  40/200  renders 976  19.0 min
+[2026-12-18 17:55:44]   dump  60/200  renders 1296  25.8 min
+[2026-12-18 18:03:11]   dump  80/200  renders 1616  33.3 min
+[2026-12-18 18:20:21]   dump 100/200  renders 2256  50.4 min
+[2026-12-18 18:27:45]   dump 120/200  renders 2576  57.8 min
+[2026-12-18 18:34:16]   dump 140/200  renders 2896  64.3 min
+[2026-12-18 18:40:45]   dump 160/200  renders 3216  70.8 min
+[2026-12-18 18:46:58]   dump 180/200  renders 3536  77.0 min
+[2026-12-18 19:01:12]   dump 200/200  renders 4168  91.3 min
+[2026-12-18 19:01:14]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_T_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:16]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_P_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:18]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_tracer_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:20]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_edot_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:21]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_T_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:23]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_P_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:24]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_tracer_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:25]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_edot_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:27]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_T_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:29]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_P_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:30]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_tracer_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:32]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_edot_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 19:01:34]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_T_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:35]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_P_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:36]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_tracer_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:38]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_edot_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 19:01:38] da_k0_N40: done in 91.7 min
+/freya/u/adutt/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-r5i602s6'}
+  warnings.warn(

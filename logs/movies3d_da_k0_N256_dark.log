@@ -1,0 +1,23 @@
+[2026-12-21 14:38:17] da_k0_N256: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 14:39:54]   dump   0/200  renders 20  1.6 min
+[2026-12-21 14:58:32]   dump  20/200  renders 420  20.2 min
+[2026-12-21 15:36:28]   dump  40/200  renders 1220  58.2 min
+[2026-12-21 15:59:33]   dump  60/200  renders 1620  81.3 min
+[2026-12-21 16:24:22]   dump  80/200  renders 2020  106.1 min
+[2026-12-21 17:11:30]   dump 100/200  renders 2820  153.2 min
+[2026-12-21 17:38:36]   dump 120/200  renders 3220  180.3 min
+[2026-12-21 18:04:30]   dump 140/200  renders 3620  206.2 min
+[2026-12-21 18:28:02]   dump 160/200  renders 4020  229.8 min
+[2026-12-21 18:51:23]   dump 180/200  renders 4420  253.1 min
+[2026-12-21 19:29:32]   dump 200/200  renders 5205  291.3 min
+[2026-12-21 19:29:34]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_solo_T_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:29:36]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_solo_P_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:29:38]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_solo_tracer_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:29:39]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_solo_vx_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:29:41]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_solo_edot_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:29:42]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_cycle_T_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:29:43]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_cycle_P_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:29:44]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_cycle_tracer_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:29:45]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_cycle_vx_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:29:47]   wrote movies3d/pairs/da_k0_N256/da_k0_N256_cycle_edot_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:29:47] da_k0_N256: done in 291.5 min

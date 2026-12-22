@@ -1,0 +1,23 @@
+[2026-12-21 15:21:11] da_k0_N40_wide: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 15:22:10]   dump   0/200  renders 20  1.0 min
+[2026-12-21 15:28:09]   dump  20/200  renders 420  7.0 min
+[2026-12-21 15:45:09]   dump  40/200  renders 1220  24.0 min
+[2026-12-21 15:52:49]   dump  60/200  renders 1620  31.6 min
+[2026-12-21 16:00:57]   dump  80/200  renders 2020  39.8 min
+[2026-12-21 16:19:53]   dump 100/200  renders 2820  58.7 min
+[2026-12-21 16:28:25]   dump 120/200  renders 3220  67.2 min
+[2026-12-21 16:36:24]   dump 140/200  renders 3620  75.2 min
+[2026-12-21 16:44:16]   dump 160/200  renders 4020  83.1 min
+[2026-12-21 16:51:48]   dump 180/200  renders 4420  90.6 min
+[2026-12-21 17:10:11]   dump 200/200  renders 5205  109.0 min
+[2026-12-21 17:10:12]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_T_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:10:13]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_P_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:10:15]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_tracer_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:10:16]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_vx_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:10:18]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_edot_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:10:19]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_T_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:10:20]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_P_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:10:21]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_tracer_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:10:22]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_vx_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:10:23]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_edot_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:10:23] da_k0_N40_wide: done in 109.2 min

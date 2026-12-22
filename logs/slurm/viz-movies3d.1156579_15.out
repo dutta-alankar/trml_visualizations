@@ -1,0 +1,26 @@
+host freya082  job 1156625  array task 15  Mon Dec 21 03:42:07 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --task 15 --threads 40
+[2026-12-21 15:42:35] da_k0_N40_wide: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-21 15:43:37]   dump   0/200  renders 20  1.0 min
+[2026-12-21 15:49:22]   dump  20/200  renders 420  6.8 min
+[2026-12-21 16:05:44]   dump  40/200  renders 1220  23.1 min
+[2026-12-21 16:13:11]   dump  60/200  renders 1620  30.6 min
+[2026-12-21 16:21:07]   dump  80/200  renders 2020  38.5 min
+[2026-12-21 16:39:52]   dump 100/200  renders 2820  57.3 min
+[2026-12-21 16:48:08]   dump 120/200  renders 3220  65.5 min
+[2026-12-21 16:55:53]   dump 140/200  renders 3620  73.3 min
+[2026-12-21 17:03:22]   dump 160/200  renders 4020  80.8 min
+[2026-12-21 17:10:42]   dump 180/200  renders 4420  88.1 min
+[2026-12-21 17:29:12]   dump 200/200  renders 5205  106.6 min
+[2026-12-21 17:29:14]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_T_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:29:15]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_P_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:29:17]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_tracer_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:29:18]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_vx_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:29:20]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_edot_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:29:21]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_T_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:29:22]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_P_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:29:23]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_tracer_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:29:24]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_vx_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:29:25]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_edot_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:29:25] da_k0_N40_wide: done in 106.8 min

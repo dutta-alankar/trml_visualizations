@@ -1,0 +1,27 @@
+host freya091  job 1156597  array task 2  Mon Dec 21 02:30:40 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --task 2 --threads 40
+[2026-12-21 14:31:23] k0_Da1465_N256: 11 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-21 14:33:03]   dump   0/200  renders 24  1.7 min
+[2026-12-21 14:54:16]   dump  20/200  renders 504  22.9 min
+[2026-12-21 15:40:11]   dump  40/200  renders 1384  68.8 min
+[2026-12-21 16:14:29]   dump  60/200  renders 1864  103.1 min
+[2026-12-21 16:49:48]   dump  80/200  renders 2344  138.4 min
+[2026-12-21 17:45:41]   dump 100/200  renders 3224  194.3 min
+[2026-12-21 18:22:48]   dump 120/200  renders 3704  231.4 min
+[2026-12-21 18:59:46]   dump 140/200  renders 4184  268.4 min
+[2026-12-21 19:36:35]   dump 160/200  renders 4664  305.2 min
+[2026-12-21 20:14:21]   dump 180/200  renders 5144  343.0 min
+[2026-12-21 21:12:49]   dump 200/200  renders 6086  401.4 min
+[2026-12-21 21:12:51]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_fields_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 21:12:52]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_T_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 21:12:54]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_P_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 21:12:56]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_tracer_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 21:12:58]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_vx_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 21:13:00]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_edot_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 21:13:01]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_T_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 21:13:02]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_P_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 21:13:03]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_tracer_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 21:13:04]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_vx_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 21:13:05]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_edot_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 21:13:05] k0_Da1465_N256: done in 401.7 min

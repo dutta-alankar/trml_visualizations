@@ -1,0 +1,23 @@
+[2026-12-21 14:45:13] res_k0_Da1465: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 14:46:36]   dump   0/200  renders 20  1.4 min
+[2026-12-21 14:57:59]   dump  20/200  renders 420  12.7 min
+[2026-12-21 15:23:15]   dump  40/200  renders 1220  38.0 min
+[2026-12-21 15:37:38]   dump  60/200  renders 1620  52.4 min
+[2026-12-21 15:53:18]   dump  80/200  renders 2020  68.1 min
+[2026-12-21 16:24:41]   dump 100/200  renders 2820  99.5 min
+[2026-12-21 16:41:39]   dump 120/200  renders 3220  116.4 min
+[2026-12-21 16:57:40]   dump 140/200  renders 3620  132.4 min
+[2026-12-21 17:12:40]   dump 160/200  renders 4020  147.4 min
+[2026-12-21 17:27:20]   dump 180/200  renders 4420  162.1 min
+[2026-12-21 17:54:48]   dump 200/200  renders 5205  189.6 min
+[2026-12-21 17:54:50]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_solo_T_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:54:51]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_solo_P_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:54:53]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_solo_tracer_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:54:55]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_solo_vx_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:54:56]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_solo_edot_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:54:58]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_cycle_T_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:54:59]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_cycle_P_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:55:00]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_cycle_tracer_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:55:01]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_cycle_vx_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:55:03]   wrote movies3d/pairs/res_k0_Da1465/res_k0_Da1465_cycle_edot_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:55:03] res_k0_Da1465: done in 189.8 min

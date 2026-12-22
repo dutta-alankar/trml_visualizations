@@ -1,0 +1,36 @@
+host freya133  job 1156664  array task 1  Mon Dec 21 05:11:28 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_compare.py --shard 1/3 --workers 6 --threads 6
+9 sets
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+[1/9] shear_Da7.324e5: stills: done; movies: 20 movies, 911 frames (42.3 min)  elapsed 42.3 min
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+[2/9] shear_Da1.465e4: stills: done; movies: 20 movies, 911 frames (46.3 min)  elapsed 46.3 min
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+[3/9] kappa_Da1.465e5: stills: done; movies: 20 movies, 911 frames (48.1 min)  elapsed 48.1 min
+[4/9] da_k0.005411: stills: done; movies: 20 movies, 911 frames (51.2 min)  elapsed 51.2 min
+[5/9] da_k32.46: stills: done; movies: 20 movies, 911 frames (51.2 min)  elapsed 51.2 min
+[6/9] da_k0.7575: stills: done; movies: 20 movies, 911 frames (51.5 min)  elapsed 51.5 min
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/compose.py:144: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+  fig = plt.figure(figsize=(W / dpi, H / dpi), dpi=dpi)
+[7/9] res_k10.82_Da14.65: stills: done; movies: 20 movies, 911 frames (26.1 min)  elapsed 68.4 min
+[8/9] res_k2.164_Da1465: stills: done; movies: 20 movies, 911 frames (25.6 min)  elapsed 71.9 min
+[9/9] res_k0_Da14.65: stills: done; movies: 20 movies, 911 frames (86.8 min)  elapsed 134.9 min

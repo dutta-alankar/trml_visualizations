@@ -1,0 +1,28 @@
+[2026-12-21 12:57:54] da_k0_N40: 8 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 12:58:41]   dump   0/200  renders 16  0.8 min
+[2026-12-21 13:02:40]   dump  20/200  renders 336  4.8 min
+[2026-12-21 13:13:16]   dump  40/200  renders 976  15.4 min
+[2026-12-21 13:18:34]   dump  60/200  renders 1296  20.7 min
+[2026-12-21 17:38:19] da_k0_N40: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 17:39:15]   dump   0/200  renders 20  0.9 min
+[2026-12-21 17:45:13]   dump  20/200  renders 420  6.9 min
+[2026-12-21 18:01:38]   dump  40/200  renders 1220  23.3 min
+[2026-12-21 18:09:05]   dump  60/200  renders 1620  30.8 min
+[2026-12-21 18:17:03]   dump  80/200  renders 2020  38.7 min
+[2026-12-21 18:35:52]   dump 100/200  renders 2820  57.6 min
+[2026-12-21 18:44:26]   dump 120/200  renders 3220  66.1 min
+[2026-12-21 18:52:36]   dump 140/200  renders 3620  74.3 min
+[2026-12-21 19:00:32]   dump 160/200  renders 4020  82.2 min
+[2026-12-21 19:08:09]   dump 180/200  renders 4420  89.8 min
+[2026-12-21 19:26:32]   dump 200/200  renders 5205  108.2 min
+[2026-12-21 19:26:33]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_T_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:26:35]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_P_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:26:36]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_tracer_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:26:38]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_vx_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:26:39]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_edot_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:26:40]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_T_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:26:41]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_P_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:26:42]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_tracer_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:26:43]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_vx_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:26:44]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_edot_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:26:44] da_k0_N40: done in 108.4 min

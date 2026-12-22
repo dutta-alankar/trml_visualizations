@@ -1,0 +1,24 @@
+[2026-12-21 16:30:31] k0_Da14.65_N256: 11 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 16:32:10]   dump   0/200  renders 24  1.6 min
+[2026-12-21 16:50:23]   dump  20/200  renders 504  19.8 min
+[2026-12-21 17:48:02]   dump  40/200  renders 1384  77.5 min
+[2026-12-21 18:25:02]   dump  60/200  renders 1864  114.5 min
+[2026-12-21 19:01:46]   dump  80/200  renders 2344  151.2 min
+[2026-12-21 19:59:36]   dump 100/200  renders 3224  209.1 min
+[2026-12-21 20:36:49]   dump 120/200  renders 3704  246.3 min
+[2026-12-21 21:15:09]   dump 140/200  renders 4184  284.6 min
+[2026-12-21 21:48:52]   dump 160/200  renders 4664  318.3 min
+[2026-12-21 22:24:43]   dump 180/200  renders 5144  354.2 min
+[2026-12-21 23:18:12]   dump 200/200  renders 6086  407.7 min
+[2026-12-21 23:18:13]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_fields_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:18:15]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_solo_T_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:18:16]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_solo_P_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:18:18]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_solo_tracer_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:18:20]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_solo_vx_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:18:21]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_solo_edot_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:18:22]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_cycle_T_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:18:23]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_cycle_P_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:18:24]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_cycle_tracer_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:18:25]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_cycle_vx_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:18:25]   wrote movies3d/single/k0_Da14.65_N256/k0_Da14.65_N256_cycle_edot_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:18:25] k0_Da14.65_N256: done in 407.9 min

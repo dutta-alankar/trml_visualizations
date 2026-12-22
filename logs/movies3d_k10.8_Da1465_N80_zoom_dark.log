@@ -1,0 +1,24 @@
+[2026-12-21 17:00:06] k10.8_Da1465_N80: 11 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 17:01:13]   dump   0/200  renders 24  1.1 min
+[2026-12-21 17:10:02]   dump  20/200  renders 504  9.9 min
+[2026-12-21 17:32:16]   dump  40/200  renders 1384  32.1 min
+[2026-12-21 17:46:16]   dump  60/200  renders 1864  46.2 min
+[2026-12-21 18:02:44]   dump  80/200  renders 2344  62.6 min
+[2026-12-21 18:32:38]   dump 100/200  renders 3224  92.5 min
+[2026-12-21 18:49:44]   dump 120/200  renders 3704  109.6 min
+[2026-12-21 19:06:12]   dump 140/200  renders 4184  126.1 min
+[2026-12-21 19:22:03]   dump 160/200  renders 4664  141.9 min
+[2026-12-21 19:37:18]   dump 180/200  renders 5144  157.2 min
+[2026-12-21 20:04:29]   dump 200/200  renders 6086  184.4 min
+[2026-12-21 20:04:30]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_fields_zoom_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:04:32]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_solo_T_zoom_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:04:34]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_solo_P_zoom_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:04:36]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_solo_tracer_zoom_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:04:38]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_solo_vx_zoom_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:04:40]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_solo_edot_zoom_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:04:41]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_cycle_T_zoom_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:04:42]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_cycle_P_zoom_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:04:43]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_cycle_tracer_zoom_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:04:44]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_cycle_vx_zoom_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:04:45]   wrote movies3d/single/k10.8_Da1465_N80/k10.8_Da1465_N80_cycle_edot_zoom_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:04:45] k10.8_Da1465_N80: done in 184.6 min

@@ -1,0 +1,15 @@
+host freya075  job 1155822  array task 2  Fri Dec 18 07:36:51 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_compare.py --shard 2/3 --workers 4 --threads 10
+8 sets
+[1/8] da_k0: stills: skip; movies: skip (0.1 min)  elapsed 0.1 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2/8] kappa_Da14.65: stills: done; movies: 8 movies, 452 frames (15.8 min)  elapsed 16.0 min
+[3/8] da_k0.05411: stills: skip; movies: 8 movies, 452 frames (19.6 min)  elapsed 19.6 min
+[4/8] da_k5.411: stills: done; movies: 8 movies, 452 frames (20.0 min)  elapsed 20.0 min
+[5/8] da_k10.82: stills: done; movies: 8 movies, 452 frames (20.9 min)  elapsed 20.9 min
+[6/8] res_k10.82_Da1465: stills: done; movies: 8 movies, 452 frames (8.2 min)  elapsed 28.2 min
+[7/8] shear_Da1465: stills: done; movies: 8 movies, 452 frames (15.6 min)  elapsed 31.6 min
+[8/8] kappa_Da1.465e4_M0.248: stills: done; movies: 8 movies, 452 frames (13.7 min)  elapsed 33.3 min

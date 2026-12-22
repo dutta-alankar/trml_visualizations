@@ -1,0 +1,102 @@
+host freya083  job 1156666  array task 1  Mon Dec 21 05:19:34 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_run_stills.py --shard 1/4 --workers 8 --threads 5
+83 runs selected, 83 to do
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[1/83] k0.0005411_Da293_N40_M0.665: done (240 s)  elapsed 4.0 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2/83] k0.0005411_Da14.65_N40_M0.665: done (250 s)  elapsed 4.2 min
+[3/83] k0.0005411_Da1.465e+05_N40_M0.665: done (256 s)  elapsed 4.3 min
+[4/83] k0.0005411_Da2.93e+05_N40_M0.665: done (266 s)  elapsed 4.4 min
+[5/83] k0.0005411_Da0.1465_N40_M0.665: done (303 s)  elapsed 5.1 min
+[6/83] k0_Da1465_N128_M0.665: done (306 s)  elapsed 5.1 min
+[7/83] k10.82_Da1465_N80_M0.665: done (316 s)  elapsed 5.3 min
+[8/83] k0.0005411_Da586_N40_M0.665: done (218 s)  elapsed 7.6 min
+[9/83] k0.0005411_Da73.25_N40_M0.665: done (216 s)  elapsed 7.8 min
+[10/83] k0.005411_Da1.465e+04_N40_M0.665: done (206 s)  elapsed 7.9 min
+[11/83] k0.0005411_Da8789_N40_M0.665: done (221 s)  elapsed 8.0 min
+[12/83] k0.005411_Da1318_N40_M0.665: done (208 s)  elapsed 8.5 min
+[13/83] k0.005411_Da2.93e+04_N40_M0.665: done (210 s)  elapsed 8.6 min
+[14/83] k0.005411_Da2930_N40_M0.665: done (209 s)  elapsed 8.8 min
+[15/83] k0_Da1465_N256_M0.665: done (627 s)  elapsed 10.5 min
+[16/83] k0.005411_Da878.9_N40_M0.665: done (205 s)  elapsed 11.3 min
+[17/83] k0.005411_Da5860_N40_M0.665: done (222 s)  elapsed 11.3 min
+[18/83] k0.005411_Da7.324e+05_N40_M0.665: done (252 s)  elapsed 12.0 min
+[19/83] k0.05411_Da1172_N40_M0.665: done (212 s)  elapsed 12.1 min
+[20/83] k0.05411_Da1.465_N40_M0.665: done (265 s)  elapsed 12.4 min
+[21/83] k0.05411_Da2051_N40_M0.665: done (243 s)  elapsed 12.8 min
+[22/83] k0.05411_Da1465_N40_M0.665: done (260 s)  elapsed 13.0 min
+[23/83] k0.05411_Da4395_N40_M0.665: done (270 s)  elapsed 15.0 min
+[24/83] k0.05411_Da7.324e+04_N40_M0.665: done (263 s)  elapsed 15.7 min
+[25/83] k0.05411_Da7324_N40_M0.665: done (262 s)  elapsed 15.7 min
+[26/83] k0.3_Da14.65_N40_M0.665: done (224 s)  elapsed 16.1 min
+[27/83] k0.3_Da1.465e+05_N40_M0.665: done (252 s)  elapsed 16.3 min
+[28/83] k0.3_Da293_N40_M0.665: done (207 s)  elapsed 16.4 min
+[29/83] k0.3_Da2.93e+05_N40_M0.665: done (217 s)  elapsed 16.4 min
+[30/83] k0.3_Da0.7325_N40_M0.665: done (289 s)  elapsed 16.8 min
+[31/83] k0.3_Da5860_N40_M0.665: done (207 s)  elapsed 18.4 min
+[32/83] k0.3_Da7.324e+05_N40_M0.665: done (246 s)  elapsed 19.8 min
+[33/83] k0.7575_Da1025_N40_M0.665: done (229 s)  elapsed 20.1 min
+[34/83] k0.7575_Da205.1_N40_M0.665: done (236 s)  elapsed 20.4 min
+[35/83] k0.3_Da878.9_N40_M0.665: done (279 s)  elapsed 20.4 min
+[36/83] k0.7575_Da1.465_N40_M0.665: done (276 s)  elapsed 20.7 min
+[37/83] k0.7575_Da146.5_N40_M0.665: done (262 s)  elapsed 20.8 min
+[38/83] k0.7575_Da586_N40_M0.665: done (161 s)  elapsed 21.1 min
+[39/83] k0.7575_Da439.5_N40_M0.665: done (263 s)  elapsed 21.2 min
+[40/83] k0.7575_Da73.25_N40_M0.665: done (229 s)  elapsed 23.6 min
+[41/83] k0_Da1.465e+04_N40_M0.0665: done (204 s)  elapsed 23.8 min
+[42/83] k0.7575_Da8789_N40_M0.665: done (237 s)  elapsed 24.0 min
+[43/83] k0_Da1.465e+04_N40_M0.665: done (237 s)  elapsed 24.3 min
+[44/83] k0_Da1172_N40_M0.665: done (244 s)  elapsed 24.8 min
+[45/83] k0_Da1.465e+05_N40_M0.479: done (251 s)  elapsed 24.9 min
+[46/83] k0_Da1465_N40_M0.0665: done (233 s)  elapsed 25.0 min
+[47/83] k0_Da1465_N40_M0.665: done (231 s)  elapsed 25.0 min
+[48/83] k0_Da4395_N40_M0.479: done (157 s)  elapsed 26.6 min
+[49/83] k0_Da205.1_N40_M0.665: done (254 s)  elapsed 27.8 min
+[50/83] k0_Da439.5_N40_M0.665: done (264 s)  elapsed 28.2 min
+[51/83] k0_Da586_N40_M0.665: done (251 s)  elapsed 28.5 min
+[52/83] k0_Da8789_N40_M0.665: done (212 s)  elapsed 28.5 min
+[53/83] k0_Da7.324e+05_N40_M0.248: done (225 s)  elapsed 28.6 min
+[54/83] k0_Da73.25_N40_M0.665: done (260 s)  elapsed 29.2 min
+[55/83] k10.82_Da1.465e+04_N40_M0.665: done (263 s)  elapsed 29.4 min
+[56/83] k10.82_Da1318_N40_M0.665: done (231 s)  elapsed 30.5 min
+[57/83] k10.82_Da2930_N40_M0.665: done (164 s)  elapsed 30.9 min
+[58/83] k10.82_Da2.93e+04_N40_M0.665: done (232 s)  elapsed 31.7 min
+[59/83] k10.82_Da5860_N40_M0.665: done (209 s)  elapsed 32.0 min
+[60/83] k10.82_Da7.324e+05_N40_M0.665: done (216 s)  elapsed 32.1 min
+[61/83] k10.82_Da878.9_N40_M0.665: done (220 s)  elapsed 32.3 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[62/83] k2.164_Da1025_N40_M0.665: done (252 s)  elapsed 33.6 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[63/83] k2.164_Da1.465_N40_M0.665: done (268 s)  elapsed 33.7 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[64/83] k2.164_Da146.5_N40_M0.665: done (211 s)  elapsed 34.1 min
+[65/83] k2.164_Da205.1_N40_M0.665: done (245 s)  elapsed 35.0 min
+[66/83] k2.164_Da732.5_N40_M0.665: done (191 s)  elapsed 35.3 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[67/83] k2.164_Da7.324_N40_M0.665: done (210 s)  elapsed 35.5 min
+[68/83] k2.164_Da439.5_N40_M0.665: done (227 s)  elapsed 35.5 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[69/83] k32.46_Da0.1465_N40_M0.665: done (252 s)  elapsed 36.5 min
+[70/83] k32.46_Da14.65_N40_M0.665: done (186 s)  elapsed 36.8 min
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[71/83] k32.46_Da1.465e+05_N40_M0.665: done (248 s)  elapsed 37.8 min
+[72/83] k32.46_Da293_N40_M0.665: done (209 s)  elapsed 38.5 min
+[73/83] k32.46_Da2.93e+05_N40_M0.665: done (268 s)  elapsed 38.5 min
+[74/83] k32.46_Da73.25_N40_M0.665: done (193 s)  elapsed 38.7 min
+[75/83] k32.46_Da586_N40_M0.665: done (259 s)  elapsed 39.6 min
+[76/83] k32.46_Da8789_N40_M0.665: done (254 s)  elapsed 39.7 min
+[77/83] k5.411_Da1.465e+04_N40_M0.248: done (216 s)  elapsed 40.1 min
+[78/83] k5.411_Da1172_N40_M0.665: done (209 s)  elapsed 40.3 min
+[79/83] k5.411_Da1465_N40_M0.665: done (164 s)  elapsed 40.5 min
+[80/83] k5.411_Da7.324e+04_N40_M0.665: done (150 s)  elapsed 41.2 min
+[81/83] k5.411_Da4395_N40_M0.665: done (219 s)  elapsed 42.2 min
+[82/83] k5.411_Da2051_N40_M0.665: done (227 s)  elapsed 42.3 min
+[83/83] k5.411_Da7324_N40_M0.665: done (196 s)  elapsed 42.9 min

@@ -1,0 +1,32 @@
+host freya145  job 1155842  array task 5  Fri Dec 18 07:42:12 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --order-index 5 --threads 40
+[2026-12-18 19:42:32] kappa_Da1.465e4_N40: 16 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-18 19:43:33]   dump   0/200  renders 16  1.0 min
+[2026-12-18 19:47:23]   dump  20/200  renders 336  4.8 min
+[2026-12-18 19:57:33]   dump  40/200  renders 976  15.0 min
+[2026-12-18 20:02:10]   dump  60/200  renders 1296  19.6 min
+[2026-12-18 20:07:05]   dump  80/200  renders 1616  24.5 min
+[2026-12-18 20:18:42]   dump 100/200  renders 2256  36.2 min
+[2026-12-18 20:23:56]   dump 120/200  renders 2576  41.4 min
+[2026-12-18 20:28:55]   dump 140/200  renders 2896  46.4 min
+[2026-12-18 20:33:43]   dump 160/200  renders 3216  51.2 min
+[2026-12-18 20:38:23]   dump 180/200  renders 3536  55.8 min
+[2026-12-18 20:50:19]   dump 200/200  renders 4168  67.8 min
+[2026-12-18 20:50:21]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_T_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:23]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_P_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:24]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_tracer_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:26]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_edot_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:27]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_T_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:28]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_P_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:30]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_tracer_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:31]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_edot_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:33]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_T_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:34]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_P_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:36]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_tracer_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:37]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_edot_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:50:39]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_T_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:40]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_P_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:41]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_tracer_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:43]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_edot_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:50:43] kappa_Da1.465e4_N40: done in 68.2 min

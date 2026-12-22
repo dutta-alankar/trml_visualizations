@@ -1,0 +1,29 @@
+[2026-12-18 19:42:42] kappa_Da1465_N80: 16 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-18 19:43:45]   dump   0/200  renders 16  1.0 min
+[2026-12-18 19:48:32]   dump  20/200  renders 336  5.8 min
+[2026-12-18 20:01:41]   dump  40/200  renders 976  19.0 min
+[2026-12-18 20:08:10]   dump  60/200  renders 1296  25.5 min
+[2026-12-18 20:15:13]   dump  80/200  renders 1616  32.5 min
+[2026-12-18 20:30:59]   dump 100/200  renders 2256  48.3 min
+[2026-12-18 20:38:37]   dump 120/200  renders 2576  55.9 min
+[2026-12-18 20:45:56]   dump 140/200  renders 2896  63.2 min
+[2026-12-18 20:52:40]   dump 160/200  renders 3216  70.0 min
+[2026-12-18 20:59:10]   dump 180/200  renders 3536  76.5 min
+[2026-12-18 21:13:51]   dump 200/200  renders 4168  91.1 min
+[2026-12-18 21:13:53]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_T_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:13:54]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_P_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:13:56]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_tracer_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:13:58]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_edot_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:13:59]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_T_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:01]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_P_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:02]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_tracer_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:04]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_edot_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:05]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_T_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:14:07]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_P_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:14:09]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_tracer_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:14:10]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_edot_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:14:12]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_T_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:13]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_P_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:15]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_tracer_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:16]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_edot_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:14:16] kappa_Da1465_N80: done in 91.6 min

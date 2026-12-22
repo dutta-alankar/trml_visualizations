@@ -1,0 +1,29 @@
+[2026-12-18 19:42:41] da_k0_N40_wide: 16 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-18 19:43:39]   dump   0/200  renders 16  1.0 min
+[2026-12-18 19:47:18]   dump  20/200  renders 336  4.6 min
+[2026-12-18 19:57:39]   dump  40/200  renders 976  15.0 min
+[2026-12-18 20:02:27]   dump  60/200  renders 1296  19.8 min
+[2026-12-18 20:07:31]   dump  80/200  renders 1616  24.8 min
+[2026-12-18 20:19:06]   dump 100/200  renders 2256  36.4 min
+[2026-12-18 20:24:24]   dump 120/200  renders 2576  41.7 min
+[2026-12-18 20:29:30]   dump 140/200  renders 2896  46.8 min
+[2026-12-18 20:34:20]   dump 160/200  renders 3216  51.6 min
+[2026-12-18 20:39:00]   dump 180/200  renders 3536  56.3 min
+[2026-12-18 20:50:58]   dump 200/200  renders 4168  68.3 min
+[2026-12-18 20:51:00]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_T_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:01]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_P_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:03]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_tracer_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:05]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_edot_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:06]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_T_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:08]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_P_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:09]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_tracer_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:10]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_edot_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:12]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_T_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:14]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_P_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:15]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_tracer_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:17]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_solo_edot_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:51:18]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_T_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:20]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_P_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:21]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_tracer_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:22]   wrote movies3d/pairs/da_k0_N40_wide/da_k0_N40_wide_cycle_edot_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:51:22] da_k0_N40_wide: done in 68.7 min

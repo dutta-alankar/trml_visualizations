@@ -1,0 +1,27 @@
+host freya171  job 1156648  array task 25  Mon Dec 21 04:53:51 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --task 25 --threads 40
+[2026-12-21 16:54:05] k0_Da1465_N256: 11 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-21 16:55:38]   dump   0/200  renders 24  1.5 min
+[2026-12-21 17:15:40]   dump  20/200  renders 504  21.6 min
+[2026-12-21 18:02:39]   dump  40/200  renders 1384  68.6 min
+[2026-12-21 18:36:37]   dump  60/200  renders 1864  102.5 min
+[2026-12-21 19:13:02]   dump  80/200  renders 2344  139.0 min
+[2026-12-21 20:12:22]   dump 100/200  renders 3224  198.3 min
+[2026-12-21 20:51:00]   dump 120/200  renders 3704  236.9 min
+[2026-12-21 21:29:04]   dump 140/200  renders 4184  275.0 min
+[2026-12-21 22:07:14]   dump 160/200  renders 4664  313.2 min
+[2026-12-21 22:45:00]   dump 180/200  renders 5144  350.9 min
+[2026-12-21 23:41:55]   dump 200/200  renders 6086  407.8 min
+[2026-12-21 23:41:57]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_fields_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:41:59]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_T_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:42:01]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_P_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:42:03]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_tracer_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:42:06]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_vx_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:42:08]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_solo_edot_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 23:42:09]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_T_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:42:10]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_P_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:42:12]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_tracer_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:42:13]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_vx_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:42:14]   wrote movies3d/single/k0_Da1465_N256/k0_Da1465_N256_cycle_edot_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 23:42:14] k0_Da1465_N256: done in 408.2 min

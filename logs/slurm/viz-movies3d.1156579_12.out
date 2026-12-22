@@ -1,0 +1,26 @@
+host freya076  job 1156618  array task 12  Mon Dec 21 03:19:55 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --task 12 --threads 40
+[2026-12-21 15:20:22] kappa_Da1465_N80: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-21 15:21:28]   dump   0/200  renders 20  1.1 min
+[2026-12-21 15:29:19]   dump  20/200  renders 420  8.9 min
+[2026-12-21 15:49:56]   dump  40/200  renders 1220  29.5 min
+[2026-12-21 16:00:05]   dump  60/200  renders 1620  39.7 min
+[2026-12-21 16:11:24]   dump  80/200  renders 2020  51.0 min
+[2026-12-21 16:36:24]   dump 100/200  renders 2820  76.0 min
+[2026-12-21 16:48:17]   dump 120/200  renders 3220  87.9 min
+[2026-12-21 16:59:41]   dump 140/200  renders 3620  99.3 min
+[2026-12-21 17:10:12]   dump 160/200  renders 4020  109.8 min
+[2026-12-21 17:20:14]   dump 180/200  renders 4420  119.8 min
+[2026-12-21 17:42:04]   dump 200/200  renders 5205  141.7 min
+[2026-12-21 17:42:06]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_T_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:42:07]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_P_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:42:09]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_tracer_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:42:10]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_vx_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:42:12]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_solo_edot_dark.mp4 (955 frames, 31.8 s)
+[2026-12-21 17:42:13]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_T_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:42:14]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_P_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:42:15]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_tracer_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:42:16]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_vx_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:42:17]   wrote movies3d/pairs/kappa_Da1465_N80/kappa_Da1465_N80_cycle_edot_dark.mp4 (2243 frames, 74.8 s)
+[2026-12-21 17:42:17] kappa_Da1465_N80: done in 141.9 min

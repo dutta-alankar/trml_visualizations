@@ -1,0 +1,32 @@
+host freya168  job 1155841  array task 4  Fri Dec 18 07:41:34 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --order-index 4 --threads 40
+[2026-12-18 19:41:52] shear_k0_Da1465_N40: 16 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-18 19:42:53]   dump   0/200  renders 16  1.0 min
+[2026-12-18 19:46:36]   dump  20/200  renders 336  4.7 min
+[2026-12-18 19:56:15]   dump  40/200  renders 976  14.4 min
+[2026-12-18 20:00:32]   dump  60/200  renders 1296  18.7 min
+[2026-12-18 20:05:09]   dump  80/200  renders 1616  23.3 min
+[2026-12-18 20:16:12]   dump 100/200  renders 2256  34.3 min
+[2026-12-18 20:21:05]   dump 120/200  renders 2576  39.2 min
+[2026-12-18 20:25:54]   dump 140/200  renders 2896  44.0 min
+[2026-12-18 20:30:35]   dump 160/200  renders 3216  48.7 min
+[2026-12-18 20:35:00]   dump 180/200  renders 3536  53.1 min
+[2026-12-18 20:46:13]   dump 200/200  renders 4168  64.3 min
+[2026-12-18 20:46:15]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_T_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:16]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_P_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:17]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_tracer_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:19]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_edot_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:20]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_T_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:22]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_P_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:23]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_tracer_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:24]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_edot_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:26]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_T_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:27]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_P_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:28]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_tracer_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:30]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_solo_edot_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 20:46:31]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_T_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:33]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_P_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:34]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_tracer_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:35]   wrote movies3d/pairs/shear_k0_Da1465_N40/shear_k0_Da1465_N40_cycle_edot_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 20:46:35] shear_k0_Da1465_N40: done in 64.7 min

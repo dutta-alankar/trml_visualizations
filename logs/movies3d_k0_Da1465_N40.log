@@ -1,0 +1,31 @@
+[2026-12-18 19:42:41] k0_Da1465_N40: 18 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-18 19:43:42]   dump   0/200  renders 20  1.0 min
+[2026-12-18 19:47:59]   dump  20/200  renders 420  5.3 min
+[2026-12-18 19:58:12]   dump  40/200  renders 1140  15.5 min
+[2026-12-18 20:03:15]   dump  60/200  renders 1540  20.6 min
+[2026-12-18 20:09:10]   dump  80/200  renders 1940  26.5 min
+[2026-12-18 20:21:31]   dump 100/200  renders 2660  38.8 min
+[2026-12-18 20:27:49]   dump 120/200  renders 3060  45.1 min
+[2026-12-18 20:34:05]   dump 140/200  renders 3460  51.4 min
+[2026-12-18 20:40:17]   dump 160/200  renders 3860  57.6 min
+[2026-12-18 20:46:33]   dump 180/200  renders 4260  63.9 min
+[2026-12-18 21:00:35]   dump 200/200  renders 5050  77.9 min
+[2026-12-18 21:00:37]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_quad_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:38]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_T_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:40]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_P_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:42]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_tracer_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:43]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_edot_dark.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:45]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_T_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:00:46]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_P_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:00:48]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_tracer_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:00:49]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_edot_dark.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:00:51]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_quad_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:52]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_T_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:54]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_P_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:56]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_tracer_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:57]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_edot_light.mp4 (474 frames, 15.8 s)
+[2026-12-18 21:00:59]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_T_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:01:00]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_P_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:01:01]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_tracer_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:01:03]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_edot_light.mp4 (968 frames, 32.3 s)
+[2026-12-18 21:01:03] k0_Da1465_N40: done in 78.4 min

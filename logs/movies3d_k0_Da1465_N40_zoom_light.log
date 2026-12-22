@@ -1,0 +1,24 @@
+[2026-12-21 16:59:42] k0_Da1465_N40: 11 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 17:00:48]   dump   0/200  renders 24  1.1 min
+[2026-12-21 17:07:17]   dump  20/200  renders 504  7.6 min
+[2026-12-21 17:23:22]   dump  40/200  renders 1384  23.7 min
+[2026-12-21 17:32:19]   dump  60/200  renders 1864  32.6 min
+[2026-12-21 17:42:37]   dump  80/200  renders 2344  42.9 min
+[2026-12-21 18:02:58]   dump 100/200  renders 3224  63.3 min
+[2026-12-21 18:13:57]   dump 120/200  renders 3704  74.2 min
+[2026-12-21 18:24:29]   dump 140/200  renders 4184  84.8 min
+[2026-12-21 18:34:54]   dump 160/200  renders 4664  95.2 min
+[2026-12-21 18:45:06]   dump 180/200  renders 5144  105.4 min
+[2026-12-21 19:04:57]   dump 200/200  renders 6086  125.2 min
+[2026-12-21 19:04:59]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_fields_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:05:00]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_T_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:05:02]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_P_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:05:04]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_tracer_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:05:06]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_vx_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:05:07]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_solo_edot_zoom_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:05:08]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_T_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:05:09]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_P_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:05:10]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_tracer_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:05:11]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_vx_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:05:12]   wrote movies3d/single/k0_Da1465_N40/k0_Da1465_N40_cycle_edot_zoom_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:05:12] k0_Da1465_N40: done in 125.5 min

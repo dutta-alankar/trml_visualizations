@@ -1,0 +1,16 @@
+# Python packages imported by the visualization scripts in this directory.
+# Only the scripts' own imports are listed; pip or uv installs what these
+# need in turn (llvmlite for numba, colorspacious for cmasher, ...).
+#
+# Tested with Python 3.14.3 and exactly these versions:
+#   uv pip install -r requirements.txt
+# (see "Running the scripts" in README.md)
+
+numpy==2.5.0            # arrays throughout
+scipy==1.18.0           # camera paths (PCHIP, movie.py), the arrowheads' rim (flowlines.py)
+matplotlib==3.11.0      # slices, stills, colour bars, the movies' text and colour-bar layers
+h5py==3.16.0            # reading the dumps, xdmf/data.NNNN.flt.h5
+numba==0.68.1           # the ray caster (vr.py), the streamline tracing and tubes (flowlines.py)
+cmasher==1.9.2          # colour maps
+pillow==12.3.0          # image resampling and PNG output, the title card
+imageio-ffmpeg==0.6.0   # its bundled ffmpeg encodes the MP4s (no system ffmpeg needed)

@@ -1,0 +1,3 @@
+host freya085  job 1155824  array task   Fri Dec 18 11:48:40 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_index.py
+wrote /freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/python/visualization/index.html

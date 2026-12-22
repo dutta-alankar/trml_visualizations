@@ -1,0 +1,1 @@
+# no local jobs: everything runs as slurm jobs since 18 Dec 19:02 (logs/slurm/jobs.txt)

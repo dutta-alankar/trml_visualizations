@@ -1,0 +1,23 @@
+[2026-12-21 15:06:02] kappa_Da1.465e4_N40: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 15:07:05]   dump   0/200  renders 20  1.0 min
+[2026-12-21 15:13:18]   dump  20/200  renders 420  7.3 min
+[2026-12-21 15:30:07]   dump  40/200  renders 1220  24.1 min
+[2026-12-21 15:37:47]   dump  60/200  renders 1620  31.7 min
+[2026-12-21 15:45:54]   dump  80/200  renders 2020  39.9 min
+[2026-12-21 16:04:52]   dump 100/200  renders 2820  58.8 min
+[2026-12-21 16:13:25]   dump 120/200  renders 3220  67.4 min
+[2026-12-21 16:21:30]   dump 140/200  renders 3620  75.5 min
+[2026-12-21 16:29:18]   dump 160/200  renders 4020  83.2 min
+[2026-12-21 16:36:54]   dump 180/200  renders 4420  90.9 min
+[2026-12-21 16:55:40]   dump 200/200  renders 5205  109.6 min
+[2026-12-21 16:55:42]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_T_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:55:44]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_P_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:55:45]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_tracer_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:55:47]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_vx_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:55:48]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_solo_edot_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 16:55:49]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_T_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:55:50]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_P_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:55:51]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_tracer_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:55:53]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_vx_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:55:54]   wrote movies3d/pairs/kappa_Da1.465e4_N40/kappa_Da1.465e4_N40_cycle_edot_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 16:55:54] kappa_Da1.465e4_N40: done in 109.9 min

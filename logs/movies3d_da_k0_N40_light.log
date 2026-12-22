@@ -1,0 +1,26 @@
+[2026-12-21 13:05:13] da_k0_N40: 8 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 13:05:58]   dump   0/200  renders 16  0.7 min
+[2026-12-21 13:09:47]   dump  20/200  renders 336  4.6 min
+[2026-12-21 17:41:38] da_k0_N40: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+[2026-12-21 17:42:38]   dump   0/200  renders 20  1.0 min
+[2026-12-21 17:49:12]   dump  20/200  renders 420  7.6 min
+[2026-12-21 18:06:09]   dump  40/200  renders 1220  24.5 min
+[2026-12-21 18:13:44]   dump  60/200  renders 1620  32.1 min
+[2026-12-21 18:21:57]   dump  80/200  renders 2020  40.3 min
+[2026-12-21 18:41:19]   dump 100/200  renders 2820  59.7 min
+[2026-12-21 18:50:00]   dump 120/200  renders 3220  68.4 min
+[2026-12-21 18:58:17]   dump 140/200  renders 3620  76.6 min
+[2026-12-21 19:06:13]   dump 160/200  renders 4020  84.6 min
+[2026-12-21 19:13:56]   dump 180/200  renders 4420  92.3 min
+[2026-12-21 19:32:19]   dump 200/200  renders 5205  110.7 min
+[2026-12-21 19:32:20]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_T_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:32:21]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_P_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:32:23]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_tracer_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:32:25]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_vx_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:32:26]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_solo_edot_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 19:32:27]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_T_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:32:28]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_P_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:32:29]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_tracer_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:32:31]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_vx_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:32:32]   wrote movies3d/pairs/da_k0_N40/da_k0_N40_cycle_edot_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 19:32:32] da_k0_N40: done in 110.9 min

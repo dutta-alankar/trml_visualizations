@@ -1,0 +1,26 @@
+host freya167  job 1156642  array task 23  Mon Dec 21 04:42:06 PM CET 2026
+/freya/ptmp/mpa/adutt/TRML/idefix-latest/idefix/test/HD/trml/trml/bin/python make_movies3d.py --task 23 --threads 40
+[2026-12-21 16:42:47] res_k0_Da14.65: 10 movies to make, 201 dumps, pauses at dumps [40, 100, 200]
+findfont: Font family ['stixsans'] not found. Falling back to DejaVu Sans.
+[2026-12-21 16:44:10]   dump   0/200  renders 20  1.4 min
+[2026-12-21 16:55:30]   dump  20/200  renders 420  12.7 min
+[2026-12-21 17:23:18]   dump  40/200  renders 1220  40.5 min
+[2026-12-21 17:38:59]   dump  60/200  renders 1620  56.2 min
+[2026-12-21 17:55:59]   dump  80/200  renders 2020  73.2 min
+[2026-12-21 18:29:09]   dump 100/200  renders 2820  106.4 min
+[2026-12-21 18:47:10]   dump 120/200  renders 3220  124.4 min
+[2026-12-21 19:04:07]   dump 140/200  renders 3620  141.3 min
+[2026-12-21 19:19:50]   dump 160/200  renders 4020  157.0 min
+[2026-12-21 19:34:50]   dump 180/200  renders 4420  172.0 min
+[2026-12-21 20:02:54]   dump 200/200  renders 5205  200.1 min
+[2026-12-21 20:02:55]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_solo_T_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:02:57]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_solo_P_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:02:59]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_solo_tracer_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:03:00]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_solo_vx_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:03:02]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_solo_edot_light.mp4 (955 frames, 31.8 s)
+[2026-12-21 20:03:03]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_cycle_T_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:03:04]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_cycle_P_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:03:05]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_cycle_tracer_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:03:06]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_cycle_vx_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:03:07]   wrote movies3d/pairs/res_k0_Da14.65/res_k0_Da14.65_cycle_edot_light.mp4 (2243 frames, 74.8 s)
+[2026-12-21 20:03:07] res_k0_Da14.65: done in 200.3 min
