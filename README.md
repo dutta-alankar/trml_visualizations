@@ -129,7 +129,7 @@ Every file has a `_light` twin for a light slide background.
 | `movies3d/pairs/<name>/` | 3D movies of two runs side by side |
 | `movies3d/single/<name>/` | 3D movies of one run |
 | `examples/`, `examples/previews/` | the movies shown in *Examples* (Git LFS), and their animated previews (`make_examples.py`) |
-| `index.html`, `thumbs/` | contact sheet (`python make_index.py` rebuilds it) |
+| `index.html`, `thumbs/` | contact sheet of a production (`python make_index.py` makes it; not in the repository) |
 | `logs/`, `logs/slurm/` | logs of the production runs (driver logs; one file per slurm array task) |
 | `slurm/` | the job scripts that make everything on the cluster (see *On the cluster*) |
 | `fonts/` | Open Sans, bundled for the compute nodes |
@@ -445,7 +445,7 @@ cut off), 12 h for a comparison part, 9 h for a slice-movie part, 3 h for a stil
 | `make_*.py` | the drivers (`make_examples.py` fills `examples/`) |
 | `run_after.sh` | runs a command once a given process has exited (for queueing on a workstation) |
 | `slurm/viz-*.slurm`, `slurm/viz-env.sh` | the cluster jobs and their shared environment |
-| `pages/`, `.github/workflows/pages.yml` | the GitHub Pages site: this README as a web page with the example movies as players (`python pages/build.py`; built and published on every push) |
+| `.github/workflows/pages.yml` | publishes this README as a web page with the example movies as players (GitHub Pages); the page's sources are on the `webpage` branch |
 
 Dependencies: the eight packages of `requirements.txt` (numba was installed into the trml venv for this). The font is Open Sans, Apache License 2.0. It is copied into `fonts/` from the system package `google-opensans-fonts`, licence in `fonts/LICENSE.txt`. `vis_common.register_fonts` adds it where the system copy is missing, as on the compute nodes.
 

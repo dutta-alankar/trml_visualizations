@@ -1,11 +1,14 @@
 # Publishes README.md as a web page, with the example movies playing, to GitHub Pages.
+# The page's sources (pages/build.py, style.css, theme.js) are on the `webpage` branch;
+# this file stays on main so that pushes to main rebuild the page.  After a change on
+# `webpage`, run it by hand: Actions -> Pages -> Run workflow.
 # Needs Settings -> Pages -> Build and deployment -> Source: "GitHub Actions" (set once, 22 Dec 2026).
 name: Pages
 
 on:
   push:
     branches: [main]
-    paths: [README.md, examples/**, pages/**, .github/workflows/pages.yml]
+    paths: [README.md, examples/**, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -30,6 +33,8 @@ jobs:
           git clone --no-tags --branch "${GITHUB_REF_NAME}" \
             "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
           git checkout --detach "${GITHUB_SHA}"
+          git clone --no-tags --depth 1 --branch webpage \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" "${RUNNER_TEMP}/webpage"
       # The movies are LFS objects: cache them so a rebuild does not download them again
       # (LFS downloads count against the account's LFS bandwidth).
       - name: List LFS objects
@@ -46,7 +51,7 @@ jobs:
       - name: Build the page
         run: |
           pip install markdown
-          python pages/build.py --out _site
+          python "${RUNNER_TEMP}/webpage/pages/build.py" --root . --out _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

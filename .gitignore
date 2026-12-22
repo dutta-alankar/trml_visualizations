@@ -18,6 +18,7 @@ compare/
 movies3d/
 cache/
 thumbs/
+index.html
 
 # ...except the examples shown in README.md
 !examples/
@@ -36,5 +37,5 @@ __pycache__/
 *~
 .DS_Store
 
-# the GitHub Pages build (pages/build.py)
+# the web page: its sources are on the webpage branch; a local build goes here
 _site/
