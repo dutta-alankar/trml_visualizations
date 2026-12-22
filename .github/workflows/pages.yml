@@ -21,9 +21,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          lfs: false
+      # The repository uses SHA-256 object names, which actions/checkout cannot fetch:
+      # a plain clone can.  The movies (LFS) come in the next steps.
+      - name: Clone
+        env:
+          GIT_LFS_SKIP_SMUDGE: "1"
+        run: |
+          git clone --no-tags --branch "${GITHUB_REF_NAME}" \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
+          git checkout --detach "${GITHUB_SHA}"
       # The movies are LFS objects: cache them so a rebuild does not download them again
       # (LFS downloads count against the account's LFS bandwidth).
       - name: List LFS objects
