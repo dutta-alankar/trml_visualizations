@@ -10,6 +10,8 @@ No image or movie carries explanatory notes: they show only titles, the runs' pa
 names, panel labels, axes, colour bars and the time. What each panel shows and how it is measured
 is described here.
 Open `index.html` in a browser to browse everything. Its theme buttons switch the variants.
+**Web page with the movies playing:** https://dutta-alankar.github.io/trml_visualizations/
+
 This repository holds the code and a few [examples](#examples); the full set of outputs (about 16 GB) is made by running the scripts (see *Running the scripts*).
 
 Every movie opens on a **title card**: a banner spanning the whole frame, with
@@ -443,6 +445,7 @@ cut off), 12 h for a comparison part, 9 h for a slice-movie part, 3 h for a stil
 | `make_*.py` | the drivers (`make_examples.py` fills `examples/`) |
 | `run_after.sh` | runs a command once a given process has exited (for queueing on a workstation) |
 | `slurm/viz-*.slurm`, `slurm/viz-env.sh` | the cluster jobs and their shared environment |
+| `pages/`, `.github/workflows/pages.yml` | the GitHub Pages site: this README as a web page with the example movies as players (`python pages/build.py`; built and published on every push) |
 
 Dependencies: the eight packages of `requirements.txt` (numba was installed into the trml venv for this). The font is Open Sans, Apache License 2.0. It is copied into `fonts/` from the system package `google-opensans-fonts`, licence in `fonts/LICENSE.txt`. `vis_common.register_fonts` adds it where the system copy is missing, as on the compute nodes.
 

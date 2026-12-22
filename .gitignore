@@ -35,3 +35,6 @@ __pycache__/
 *.swp
 *~
 .DS_Store
+
+# the GitHub Pages build (pages/build.py)
+_site/
