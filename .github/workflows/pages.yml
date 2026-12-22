@@ -1,5 +1,5 @@
 # Publishes README.md as a web page, with the example movies playing, to GitHub Pages.
-# Needs Settings -> Pages -> Build and deployment -> Source: "GitHub Actions" (once).
+# Needs Settings -> Pages -> Build and deployment -> Source: "GitHub Actions" (set once, 22 Dec 2026).
 name: Pages
 
 on:
